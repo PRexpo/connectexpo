@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="List your expo stall on ConnectExpo. Get discovered by visitors before, during, and after the expo.">
+  <title>List Your Stall | ConnectExpo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>body{font-family:'Manrope','Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ConnectExpo home">
+        <span class="brand-mark">CE</span>
+        <span>ConnectExpo</span>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+      <ul class="nav-links" id="mainNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="expos.html">Expos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="add-stall.html" class="nav-cta active">List Your Stall</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>List Your Stall</span>
+        </div>
+        <p class="eyebrow">For exhibitors &amp; stall owners</p>
+        <h1>List your stall on ConnectExpo</h1>
+        <p>Get your business, products, and contact details online so expo visitors can find and contact you even after the event.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <div class="form-card">
+          <h2 style="margin-bottom:8px;">Stall listing form</h2>
+          <p class="text-muted mb-24">Fill in your details. After you submit, we'll create/confirm your listing on ConnectExpo.</p>
+
+          <div class="form-note">
+            <strong>Quick setup (no backend):</strong> This form opens WhatsApp with your details pre-filled. Replace the ConnectExpo WhatsApp number in <code>app.js</code> before going live.
+          </div>
+
+          <div id="formSuccess" class="notice hidden mb-24">
+            <strong>Thank you!</strong> Your WhatsApp message was prepared. Send it to complete your stall listing request. If WhatsApp didn't open, please contact us directly.
+          </div>
+
+          <form id="stallForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="businessName">Business / Stall Name <span class="required">*</span></label>
+                <input type="text" id="businessName" class="form-control" placeholder="e.g. Shree Raj Packaging" required>
+              </div>
+              <div class="form-group">
+                <label for="contactPerson">Contact Person Name</label>
+                <input type="text" id="contactPerson" class="form-control" placeholder="Your name">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" class="form-control" placeholder="e.g. 98XXXXXXXX" required>
+              </div>
+              <div class="form-group">
+                <label for="whatsapp">WhatsApp Number</label>
+                <input type="tel" id="whatsapp" class="form-control" placeholder="Same as phone if applicable">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="category">Business Category <span class="required">*</span></label>
+                <select id="category" class="form-control" required>
+                  <option value="">Select category</option>
+                  <option>Manufacturing</option>
+                  <option>Machinery / Industrial</option>
+                  <option>Packaging</option>
+                  <option>Food &amp; Beverages</option>
+                  <option>Electrical / Electronics</option>
+                  <option>Home &amp; Lifestyle</option>
+                  <option>Textile / Fashion</option>
+                  <option>Agriculture</option>
+                  <option>Services</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="expoName">Expo Name (where you exhibited)</label>
+                <input type="text" id="expoName" class="form-control" placeholder="e.g. India Business &amp; Trade Expo 2026">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="products">Products / Services <span class="required">*</span></label>
+              <textarea id="products" class="form-control" placeholder="Describe your products or services (e.g. corrugated boxes, custom printed packaging, bulk orders)" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Business Address</label>
+              <input type="text" id="address" class="form-control" placeholder="Address (optional - you can choose to show or hide on your listing)">
+              <span class="hint">You can share your address privately with us and choose what to display publicly.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Anything else?</label>
+              <textarea id="message" class="form-control" placeholder="Expo dates, stall number, website/social links, or any special request"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Listing Request</button>
+            <p class="small text-muted mt-16 mb-0">By submitting, you agree to be contacted by ConnectExpo about your listing.</p>
+          </form>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Why list on ConnectExpo?</h3>
+            <ul class="check-list">
+              <li><span class="check-icon">&#10003;</span><span>Stay discoverable after the expo ends</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Get direct call and WhatsApp enquiries</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Show your products under the expo you attended</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Easy to share your stall link with buyers</span></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>What we need from you</h3>
+            <ul class="check-list">
+              <li><span class="check-icon">1</span><span>Business name and contact number</span></li>
+              <li><span class="check-icon">2</span><span>Product/service details</span></li>
+              <li><span class="check-icon">3</span><span>Expo name (if applicable)</span></li>
+              <li><span class="check-icon">4</span><span>Photos (you can send on WhatsApp)</span></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Prefer WhatsApp?</h3>
+            <p>Send your stall details directly and we'll help you get listed.</p>
+            <a class="btn btn-whatsapp btn-block" href="https://wa.me/919999999999?text=Hello%20ConnectExpo%2C%20I%20want%20to%20list%20my%20stall%20on%20your%20website." target="_blank" rel="noopener">Message on WhatsApp</a>
+            <p class="small text-muted mt-16 mb-0">Replace the WhatsApp number in the site files with your real number.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">ConnectExpo</div>
+          <p>ConnectExpo helps expo visitors discover stalls and products online, and helps exhibitors get leads even after the expo ends.</p>
+          <p class="small" style="color:#93a5a8;">Made for expos across India.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="expos.html">All Expos</a></li>
+            <li><a href="expos.html?status=upcoming">Upcoming Expos</a></li>
+            <li><a href="expos.html?status=past">Past Expos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Exhibitors</h4>
+          <ul class="footer-links">
+            <li><a href="add-stall.html">List Your Stall</a></li>
+            <li><a href="add-stall.html">Claim Your Listing</a></li>
+            <li><a href="contact.html">Partner With Us</a></li>
+            <li><a href="about.html">How It Works</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ConnectExpo. All rights reserved.</span>
+        <span>Built to keep expo connections alive.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
