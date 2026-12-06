@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact ConnectExpo to list your stall, add an expo, or partner with us.">
+  <title>Contact | ConnectExpo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>body{font-family:'Manrope','Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">CE</span><span>ConnectExpo</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+      <ul class="nav-links" id="mainNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="expos.html">Expos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="add-stall.html" class="nav-cta">List Your Stall</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+        <p class="eyebrow">Contact ConnectExpo</p>
+        <h1>Let's get your stall or expo listed</h1>
+        <p>Reach out to list your stall, claim a listing, add an expo, or discuss a partnership.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <div class="form-card">
+          <h2 style="margin-bottom:8px;">Send a message</h2>
+          <p class="text-muted mb-24">This form opens your email app (no backend needed). You can also use WhatsApp for a faster response.</p>
+
+          <div id="contactSuccess" class="notice hidden mb-24">
+            <strong>Message ready.</strong> Your email app should open with the message. If it didn't, use WhatsApp or email us directly.
+          </div>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="cName">Your Name <span class="required">*</span></label>
+              <input type="text" id="cName" class="form-control" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="cPhone">Phone / WhatsApp Number <span class="required">*</span></label>
+              <input type="tel" id="cPhone" class="form-control" placeholder="Your phone number" required>
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Message <span class="required">*</span></label>
+              <textarea id="cMessage" class="form-control" placeholder="Tell us: Are you a stall owner, visitor, or expo organizer? What do you need help with?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Quick contact</h3>
+            <p>For fastest response, message us on WhatsApp.</p>
+            <div class="contact-actions">
+              <a class="btn btn-whatsapp btn-block" href="https://wa.me/919999999999?text=Hello%20ConnectExpo%2C%20I%20want%20to%20know%20more%20about%20listing%20my%20stall." target="_blank" rel="noopener">WhatsApp Us</a>
+              <a class="btn btn-outline btn-block" href="tel:+919999999999">Call Us</a>
+              <a class="btn btn-outline btn-block" href="mailto:hello@connectexpo.in">hello@connectexpo.in</a>
+            </div>
+            <p class="small text-muted mt-16 mb-0">Replace these placeholder contact details with your real number/email before going live.</p>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>What can we help with?</h3>
+            <ul class="check-list">
+              <li><span class="check-icon">&#10003;</span><span>Listing your stall after an expo</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Adding an upcoming expo</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Expo organizer partnerships</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Updating/correcting a listing</span></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">ConnectExpo</div>
+          <p>ConnectExpo helps expo visitors discover stalls and products online, and helps exhibitors get leads even after the expo ends.</p>
+          <p class="small" style="color:#93a5a8;">Made for expos across India.</p>
+        </div>
+        <div class="footer-col"><h4>Explore</h4><ul class="footer-links"><li><a href="expos.html">All Expos</a></li><li><a href="expos.html?status=upcoming">Upcoming Expos</a></li><li><a href="expos.html?status=past">Past Expos</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div class="footer-col"><h4>For Exhibitors</h4><ul class="footer-links"><li><a href="add-stall.html">List Your Stall</a></li><li><a href="add-stall.html">Claim Your Listing</a></li><li><a href="contact.html">Partner With Us</a></li><li><a href="about.html">How It Works</a></li></ul></div>
+        <div class="footer-col"><h4>Company</h4><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 ConnectExpo. All rights reserved.</span><span>Built to keep expo connections alive.</span></div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
