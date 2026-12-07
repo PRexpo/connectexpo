@@ -145,8 +145,7 @@
       ];
 
       var text = encodeURIComponent(lines.join('\n'));
-      // Replace this number with your real ConnectExpo WhatsApp number before going live.
-      var connectExpoNumber = '919999999999';
+      var connectExpoNumber = '919503144436';
       var url = 'https://wa.me/' + connectExpoNumber + '?text=' + text;
       window.open(url, '_blank');
 
@@ -169,7 +168,7 @@
       var msg = (document.getElementById('cMessage') || {}).value || '';
       var subject = encodeURIComponent('ConnectExpo Enquiry from ' + name.trim());
       var body = encodeURIComponent('Name: ' + name.trim() + '\nPhone: ' + phone.trim() + '\n\nMessage:\n' + msg.trim());
-      window.location.href = 'mailto:hello@connectexpo.in?subject=' + subject + '&body=' + body;
+      window.location.href = 'mailto:connectexpopr@gmail.com?subject=' + subject + '&body=' + body;
       var success = document.getElementById('contactSuccess');
       if (success) success.classList.remove('hidden');
       contactForm.reset();

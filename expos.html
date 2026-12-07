@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse upcoming, live, and past expos on ConnectExpo. Find participating stalls, products, and exhibitor contact details.">
+  <title>Expos | ConnectExpo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>body{font-family:'Manrope','Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ConnectExpo home">
+        <span class="brand-mark">CE</span>
+        <span>ConnectExpo</span>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+      <ul class="nav-links" id="mainNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="expos.html" class="active">Expos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="add-stall.html" class="nav-cta">List Your Stall</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Expos</span>
+        </div>
+        <p class="eyebrow">Expo directory</p>
+        <h1>Explore Expos</h1>
+        <p>Browse upcoming, live, and past expos. Open an expo to find participating stalls, products, and contact details.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="search-bar">
+          <input type="text" id="expoSearch" class="search-input" placeholder="Search expo by name, category, or product..." aria-label="Search expos">
+        </div>
+
+        <div class="filter-bar" aria-label="Expo filters">
+          <button class="filter-btn active" data-filter="all" data-group="expos">All Expos</button>
+          <button class="filter-btn" data-filter="today" data-group="expos">Today / Live</button>
+          <button class="filter-btn" data-filter="upcoming" data-group="expos">Upcoming</button>
+          <button class="filter-btn" data-filter="past" data-group="expos">Past</button>
+        </div>
+
+        <div class="grid-3" id="expoGrid">
+          <a class="card card-link expo-card" href="expo.html?expo=kanagee-food-festival-2026" data-filter-item data-group="expos" data-status="past">
+            <div class="card-top">
+              <span class="badge badge-past">Past</span>
+              <span class="badge badge-category">Food Festival</span>
+            </div>
+            <h3>Kanagee Food Festival 2026</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>December 3–6, 2026</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>Kalagram, P. L. Deshpande Garden, India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Food stalls, local food brands, snacks, beverages &amp; more</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Stall listings open</span>
+              <span class="link-arrow">View stalls &rarr;</span>
+            </div>
+          </a>
+
+          <a class="card card-link expo-card" href="expo.html?expo=dairy-industry-expo-2026" data-filter-item data-group="expos" data-status="today">
+            <div class="card-top">
+              <span class="badge badge-today">Today / Live</span>
+              <span class="badge badge-category">Dairy &amp; Food Processing</span>
+            </div>
+            <h3>Dairy Industry Expo 2026</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>December 5–7, 2026</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>Mahalaxmi Lawns, India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Dairy machinery, ice cream, food processing, packaging, cold chain</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Stall listings open</span>
+              <span class="link-arrow">View expo &rarr;</span>
+            </div>
+          </a>
+
+          <a class="card card-link expo-card" href="expo.html?expo=farm-tech-india-2027" data-filter-item data-group="expos" data-status="upcoming">
+            <div class="card-top">
+              <span class="badge badge-upcoming">Upcoming</span>
+              <span class="badge badge-category">Agriculture</span>
+            </div>
+            <h3>Farm-Tech India 2027</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>February 6, 2027</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Farm technology, machinery, agriculture solutions</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Listing open</span>
+              <span class="link-arrow">View expo &rarr;</span>
+            </div>
+          </a>
+
+          <a class="card card-link expo-card" href="expo.html?expo=aahar-2027" data-filter-item data-group="expos" data-status="upcoming">
+            <div class="card-top">
+              <span class="badge badge-upcoming">Upcoming</span>
+              <span class="badge badge-category">Food &amp; Hospitality</span>
+            </div>
+            <h3>AAHAR 2027</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>March 2, 2027</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Food, hospitality, processing, beverages</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Listing open</span>
+              <span class="link-arrow">View expo &rarr;</span>
+            </div>
+          </a>
+
+          <a class="card card-link expo-card" href="expo.html?expo=food-a-fair-2027" data-filter-item data-group="expos" data-status="upcoming">
+            <div class="card-top">
+              <span class="badge badge-upcoming">Upcoming</span>
+              <span class="badge badge-category">Food &amp; Beverage</span>
+            </div>
+            <h3>Food A'Fair 2027</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>May 20, 2027</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Food products, processing, packaging, hospitality</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Listing open</span>
+              <span class="link-arrow">View expo &rarr;</span>
+            </div>
+          </a>
+
+          <a class="card card-link expo-card" href="expo.html?expo=dairy-expo-2027" data-filter-item data-group="expos" data-status="upcoming">
+            <div class="card-top">
+              <span class="badge badge-upcoming">Upcoming</span>
+              <span class="badge badge-category">Dairy</span>
+            </div>
+            <h3>Dairy Expo 2027</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>May 21, 2027</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Dairy products, equipment, processing, technology</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Listing open</span>
+              <span class="link-arrow">View expo &rarr;</span>
+            </div>
+          </a>
+
+          <a class="card card-link expo-card" href="expo.html?expo=indian-ice-cream-congress-expo-2027" data-filter-item data-group="expos" data-status="upcoming">
+            <div class="card-top">
+              <span class="badge badge-upcoming">Upcoming</span>
+              <span class="badge badge-category">Ice Cream &amp; Dairy</span>
+            </div>
+            <h3>Indian Ice Cream Congress &amp; Expo 2027</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>August 30, 2027</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Ice cream, dairy, cold chain, processing, ingredients</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Listing open</span>
+              <span class="link-arrow">View expo &rarr;</span>
+            </div>
+          </a>
+
+          <a class="card card-link expo-card" href="expo.html?expo=anuga-foodtec-india-2027" data-filter-item data-group="expos" data-status="upcoming">
+            <div class="card-top">
+              <span class="badge badge-upcoming">Upcoming</span>
+              <span class="badge badge-category">Food Tech</span>
+            </div>
+            <h3>Anuga FoodTec India 2027</h3>
+            <div class="meta">
+              <span><span class="meta-icon">&#128197;</span><span>November 26, 2027</span></span>
+              <span><span class="meta-icon">&#128205;</span><span>India</span></span>
+              <span><span class="meta-icon">&#127970;</span><span>Food processing, packaging, technology, machinery</span></span>
+            </div>
+            <div class="card-footer">
+              <span>Listing open</span>
+              <span class="link-arrow">View expo &rarr;</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="empty-state hidden mt-24" data-empty-for="expos">
+          <h3>No expos found</h3>
+          <p class="mb-0">Try a different search or filter. You can also <a href="contact.html" class="link-arrow">contact us</a> to add an expo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <h2>Are you an exhibitor or expo organizer?</h2>
+          <p>Get your expo and stalls listed on ConnectExpo. Help visitors find you before, during, and after the event.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="add-stall.html" class="btn btn-light">List Your Stall</a>
+          <a href="contact.html" class="btn btn-outline" style="border-color:#fff;color:#fff;">Partner With Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">ConnectExpo</div>
+          <p>ConnectExpo helps expo visitors discover stalls and products online, and helps exhibitors get leads even after the expo ends.</p>
+          <p class="small" style="color:#93a5a8;">Made for expos across India.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="expos.html">All Expos</a></li>
+            <li><a href="expos.html?status=upcoming">Upcoming Expos</a></li>
+            <li><a href="expos.html?status=past">Past Expos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Exhibitors</h4>
+          <ul class="footer-links">
+            <li><a href="add-stall.html">List Your Stall</a></li>
+            <li><a href="add-stall.html">Claim Your Listing</a></li>
+            <li><a href="contact.html">Partner With Us</a></li>
+            <li><a href="about.html">How It Works</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ConnectExpo. All rights reserved.</span>
+        <span>Built to keep expo connections alive.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
