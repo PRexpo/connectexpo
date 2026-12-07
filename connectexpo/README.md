@@ -17,10 +17,10 @@ Static MVP website for **ConnectExpo** — a platform to list expo stalls and he
 
 Replace these placeholders:
 
-1. **WhatsApp number** `919999999999`
+1. **WhatsApp number** `919503144436`
    - In `app.js` (search for `connectExpoNumber`)
    - In `add-stall.html`, `contact.html`, and any stall contact links if needed
-2. **Email** `hello@connectexpo.in`
+2. **Email** `connectexpopr@gmail.com`
    - In `contact.html`, `app.js`, `privacy.html`, `terms.html`, and stall enquiry links
 3. **Sample expo/stall data**
    - Update `expos.html`, `expo.html`, and `stall.html` with real expo and exhibitor details
